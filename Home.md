@@ -23,6 +23,7 @@
 | WTG3005 | Don't call ToString() on a string. |
 | WTG3006 | Prefer nameof over calling ToString on an enum literal. |
 | WTG3007 | Overrides should not simply call base. |
+| WTG3008 | Do not compare value types with null. |
 | WTG3101 | Do not nest regions. |
 | WTG3102 | Regions should not split structures. |
 | WTG3103 | Conditional compilation directives should not split structures. |
