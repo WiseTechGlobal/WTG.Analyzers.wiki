@@ -17,6 +17,7 @@
 | WTG2001 | Do not use ConfigureAwait from an async void method. |
 | WTG2002 | Avoid conditional compilation based on DEBUG. |
 | WTG2003 | Flags enums should specify explicit values. |
+| WTG2004 | Do not use Code Contracts. |
 | WTG3001 | Remove orphaned suppressions. |
 | WTG3002 | Prefer direct member access over linq. |
 | WTG3003 | Prefer direct member access over linq in an expression. |
@@ -25,6 +26,7 @@
 | WTG3006 | Prefer nameof over calling ToString on an enum literal. |
 | WTG3007 | Overrides should not simply call base. |
 | WTG3008 | Do not compare value types with null. |
+| WTG3009 | Prefer Task.CompletedTask when applicable. |
 | WTG3101 | Do not nest regions. |
 | WTG3102 | Regions should not split structures. |
 | WTG3103 | Conditional compilation directives should not split structures. |
