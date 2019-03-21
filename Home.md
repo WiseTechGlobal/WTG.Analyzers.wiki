@@ -14,6 +14,9 @@
 | WTG1011 | Use the 'var' keyword once when deconstructing an object. |
 | WTG1012 | Use the 'var' keyword instead of an explicit type where possible. |
 | WTG1013 | Don't use tuple types in public interfaces. |
+| WTG1014 | Don't nest conditional operators. |
+| WTG1015 | Conditional operators should not have multiline values. |
+| WTG1016 | Avoid the discard-coalesce-throw pattern. |
 | WTG2001 | Do not use ConfigureAwait from an async void method. |
 | WTG2002 | Avoid conditional compilation based on DEBUG. |
 | WTG2003 | Flags enums should specify explicit values. |
