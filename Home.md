@@ -21,6 +21,7 @@
 | WTG2002 | Avoid conditional compilation based on DEBUG. |
 | WTG2003 | Flags enums should specify explicit values. |
 | WTG2004 | Do not use Code Contracts. |
+| WTG2005 | Use Correct Emit Overload. |
 | WTG3001 | Remove orphaned suppressions. |
 | WTG3002 | Prefer direct member access over linq. |
 | WTG3003 | Prefer direct member access over linq in an expression. |
@@ -30,6 +31,7 @@
 | WTG3007 | Overrides should not simply call base. |
 | WTG3008 | Do not compare value types with null. |
 | WTG3009 | Prefer Task.CompletedTask when applicable. |
+| WTG3010 | Don't await trivially completed tasks. |
 | WTG3101 | Do not nest regions. |
 | WTG3102 | Regions should not split structures. |
 | WTG3103 | Conditional compilation directives should not split structures. |
