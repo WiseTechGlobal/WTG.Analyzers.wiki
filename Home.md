@@ -17,11 +17,13 @@
 | WTG1014 | Don't nest conditional operators. |
 | WTG1015 | Conditional operators should not have multiline values. |
 | WTG1016 | Avoid the discard-coalesce-throw pattern. |
+| WTG1017 | Don't define variables that could be confused with discards. |
 | WTG2001 | Do not use ConfigureAwait from an async void method. |
 | WTG2002 | Avoid conditional compilation based on DEBUG. |
 | WTG2003 | Flags enums should specify explicit values. |
 | WTG2004 | Do not use Code Contracts. |
 | WTG2005 | Use Correct Emit Overload. |
+| WTG2006 | Do not pass the Compiled option into static methods on Regex. |
 | WTG3001 | Remove orphaned suppressions. |
 | WTG3002 | Prefer direct member access over linq. |
 | WTG3003 | Prefer direct member access over linq in an expression. |
