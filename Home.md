@@ -37,6 +37,8 @@
 | WTG3008 | Do not compare value types with null. |
 | WTG3009 | Prefer Task.CompletedTask when applicable. |
 | WTG3010 | Don't await trivially completed tasks. |
+| WTG3011 | Don't mutate string arguments appended to a string builder. |
+| WTG3012 | Avoid combining bool literals in larger boolean expressions. |
 | WTG3101 | Do not nest regions. |
 | WTG3102 | Regions should not split structures. |
 | WTG3103 | Conditional compilation directives should not split structures. |
