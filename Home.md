@@ -27,6 +27,7 @@
 | WTG2006 | Do not pass the Compiled option into static methods on Regex. |
 | WTG2007 | Do not use custom values for the Reason Phrase portion of a HTTP response. |
 | WTG2008 | Do not specify path separators in string literals that represent filesystem paths. |
+| WTG2009 | Do not use MSBuildLocator.RegisterDefaults(). |
 | WTG3001 | Remove orphaned suppressions. |
 | WTG3002 | Prefer direct member access over linq. |
 | WTG3003 | Prefer direct member access over linq in an expression. |
