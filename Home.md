@@ -31,7 +31,7 @@
 | WTG3001 | Remove orphaned suppressions. |
 | WTG3002 | Prefer direct member access over linq. |
 | WTG3003 | Prefer direct member access over linq in an expression. |
-| WTG3004 | Prefer Array.Empty<>() over creating a new empty array. |
+| WTG3004 | Prefer Array.Empty\<T\>() over creating a new empty array. |
 | WTG3005 | Don't call ToString() on a string. |
 | WTG3006 | Prefer nameof over calling ToString on an enum literal. |
 | WTG3007 | Overrides should not simply call base. |
