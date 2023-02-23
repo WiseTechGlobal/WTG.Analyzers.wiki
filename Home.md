@@ -43,3 +43,4 @@
 | WTG3101 | Do not nest regions. |
 | WTG3102 | Regions should not split structures. |
 | WTG3103 | Conditional compilation directives should not split structures. |
+| WTG4001 | Using Enumerable Extension Methods on a Queryable. |
