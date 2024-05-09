@@ -40,6 +40,10 @@
 | WTG3010 | Don't await trivially completed tasks. |
 | WTG3011 | Don't mutate string arguments appended to a string builder. |
 | WTG3012 | Avoid combining bool literals in larger boolean expressions. |
+| WTG3013 | Don't use concat() when appending a single element to enumerables. |
+| WTG3014 | Don't use Concat() when prepending a single element to enumerables. |
+| WTG3015 | Don't concat two collections defined with literals. |
+| WTG3016 | Interpolated string must be purposeful, ie contain interpolated elements. |
 | WTG3101 | Do not nest regions. |
 | WTG3102 | Regions should not split structures. |
 | WTG3103 | Conditional compilation directives should not split structures. |
